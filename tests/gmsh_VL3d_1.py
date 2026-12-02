@@ -1,10 +1,10 @@
 #!/usr/bin/env python
 
 import sys
-from salome.kernel import salome
+import salome
 
 salome.salome_init()
-from salome.kernel import salome_notebook
+import salome_notebook
 notebook = salome_notebook.NoteBook()
 
 #-------------------------------------
@@ -33,7 +33,7 @@ Compound_1_1, = SHAPERSTUDY.shape(model.featureStringId(Compound_1))
 #-------------------------------------
 ### SMESH component
 #-------------------------------------
-from salome.kernel import SMESH, SALOMEDS
+import  SMESH, SALOMEDS
 from salome.smesh import smeshBuilder
 
 smesh = smeshBuilder.New()
